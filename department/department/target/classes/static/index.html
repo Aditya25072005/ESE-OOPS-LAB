@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Department Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>🏢 Department Management</h1>
+
+    <div class="form-card">
+        <input type="hidden" id="deptId">
+
+        <input type="text" id="name" placeholder="Department Name">
+        <textarea id="description" placeholder="Department Description"></textarea>
+
+        <div class="btn-group">
+            <button onclick="saveDepartment()">Save</button>
+            <button class="cancel" onclick="resetForm()">Cancel</button>
+        </div>
+    </div>
+
+    <h2>All Departments</h2>
+    <div id="departmentList"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

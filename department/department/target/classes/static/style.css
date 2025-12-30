@@ -1,0 +1,119 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #0f172a;
+    font-family: 'Segoe UI', sans-serif;
+    color: #e5e7eb;
+}
+
+.container {
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+h1, h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.form-card {
+    background: #020617;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.7);
+    margin-bottom: 30px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 12px;
+    background: #020617;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    color: #f8fafc;
+}
+
+input:focus, textarea:focus {
+    outline: none;
+    border-color: #38bdf8;
+}
+
+.btn-group {
+    display: flex;
+    gap: 10px;
+}
+
+button {
+    flex: 1;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    transform: translateY(-2px);
+}
+
+button:first-child {
+    background: #22c55e;
+    color: #022c22;
+}
+
+.cancel {
+    background: #64748b;
+    color: white;
+}
+
+#departmentList {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.card {
+    background: #020617;
+    padding: 15px;
+    border-radius: 12px;
+    border-left: 5px solid #38bdf8;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.6);
+}
+
+.card h3 {
+    color: #38bdf8;
+    margin-bottom: 8px;
+}
+
+.card p {
+    margin-bottom: 10px;
+}
+
+.card button {
+    width: auto;
+    padding: 6px 12px;
+    font-size: 13px;
+    margin-right: 5px;
+}
+
+.edit {
+    background: #facc15;
+    color: #3f2f00;
+}
+
+.delete {
+    background: #ef4444;
+    color: white;
+}
